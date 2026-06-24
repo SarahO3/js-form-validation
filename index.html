@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Js Form Validation</title>
+</head>
+<body>
+    <form novalidate>
+  <div>
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+    <span id="email-error" class="error-message"></span>
+  </div>
+  
+  <div>
+    <label for="country">Country:</label>
+    <input type="text" id="country" required>
+    <span id="country-error" class="error-message"></span>
+  </div>
+
+  <!-- <div>
+    <label for="postalCode">Postal Code:</label>
+    <input type="text" id="postalCode" required>
+    <span id="postalCode-error" class="error-message"></span>
+  </div> -->
+
+   <div>
+    <label for="password">Password:</label>
+    <input type="password" id="password" required minlength="8">
+    <span id="password-error" class="error-message"></span>
+  </div>
+
+  <div>
+    <label for="confirmPassword">Confirm Password:</label>
+    <input type="password" id="confirmPassword" required>
+    <span id="confirmPassword-error" class="error-message"></span>
+  </div>
+
+  <button type="submit">Submit</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+<!-- 
+ 1. a form with method set to post
+ 2. for email, country, postal code, password, confirm password
+ 3. use live inline validation to inform users when a field is properly field or not
+ 4. validating as you type not only upon form submission
+ 5. when a field is invalid...it should highlight in red and show an error message to guide user 
+ 6. and when field is correct, it should show a success message 
+ and give to user a high five upon submission
+ 7. form element should have no validate attribute
+ 8. use different input types and js check and report validity
+ 
+ 
+ 1.function validateInput(){
+ const emailInput = document.getElementById('email')
+ do same for other elements
+
+ const errorSpan = document.getElementById("errorSpan")
+ 
+ const inputs = input.forEach(input => {
+ input.addEventListener("input", (event) => {
+ })
+
+
+if(!input.value){
+errorSpan.textContent = errorMessage
+return
+}
+const inputName = input.value
+
+if(input.name !== input.value){
+errorSpan.textContent = errorMessage
+}
+ })
+ }
+
+ postalRegEx = []
+
+ errorMessage = [
+ {name: "success", color: "green",
+   message: "All fields filled successfully
+ and submitted🙏." },
+
+ {name: "email", color: "red", 
+ message:you need to enter a valid email 
+ type e.g @example.com"};
+
+ {name: "country", color: "red" ,
+ mesage: "The color field can not be empty"},
+
+ {name: "postalCode", color: "red",
+ message: "You  need to enter a valid postal code"}
+ ]
+
+ i saw this example on w3 schools but i was thinking of doing things my way and owing the outcome
+ 
+<input id="id1" type="number" min="100" max="300" required>
+<button onclick="myFunction()">OK</button>
+
+<p id="demo"></p>
+
+<script>
+function myFunction() {
+  const inpObj = document.getElementById("id1");
+  if (!inpObj.checkValidity()) {
+    document.getElementById("demo").innerHTML = inpObj.validationMessage;
+  }
+}
+</script>
+ -->
